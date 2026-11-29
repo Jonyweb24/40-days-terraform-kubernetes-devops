@@ -2,9 +2,9 @@ MONITORING CONFIGURATION
 
 Project: DevOps Learning Platform
 
-Environment: production
+Environment: development
 
-Monitoring Level: advanced
+Monitoring Level: basic
 
 Monitored Services:
 

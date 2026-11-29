@@ -55,3 +55,8 @@ output "monitoring_services" {
     : []
   )
 }
+
+output "all_service_names" {
+  description = "All configured service names"
+  value       = local.service_names
+}

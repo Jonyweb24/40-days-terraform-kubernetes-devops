@@ -2,18 +2,18 @@ SERVICE CONFIGURATION
 
 Project: DevOps Learning Platform
 
-Environment: production
+Environment: development
 
-Owner: Platform Engineering Team
+Owner: Development Team
 
 Service: backend
 
-Description: Production Node.js backend
+Description: Node.js backend development
 
 Port: 5000
 
-Replicas: 4
+Replicas: 1
 
-Tags: {"Critical":"true","Environment":"production","Owner":"Platform Engineering Team","Project":"Production","Team":"Platform"}
+Tags: {"Environment":"development","Owner":"Development Team","Project":"Learning","Team":"Development"}
 
 Status: ACTIVE
