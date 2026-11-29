@@ -1,0 +1,19 @@
+SERVICE CONFIGURATION
+
+Project: DevOps Learning Platform
+
+Environment: production
+
+Owner: Platform Engineering Team
+
+Service: database
+
+Description: Production PostgreSQL database
+
+Port: 5432
+
+Replicas: 2
+
+Tags: {"Critical":"true","Environment":"production","Owner":"Platform Engineering Team","Project":"Production","Team":"Platform"}
+
+Status: ACTIVE

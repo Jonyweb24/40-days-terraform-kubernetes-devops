@@ -13,7 +13,8 @@ crash.*.log
 # Variable files may contain secrets
 *.tfvars
 *.tfvars.json
-
+!day-11-terraform-advanced-modules/environments/
+!day-11-terraform-advanced-modules/environments/*.tfvars
 # Saved plans
 *.tfplan
 *.plan
@@ -28,13 +29,12 @@ override.tf.json
 .DS_Store
 Thumbs.db
 .vscode/
-<<<<<<< HEAD
-# Terraform state backups
-=======
-# Terraform local backup
+# Terraform state backups and local backups
 **/backups/
 
 # Day 7/8 state backup JSON
->>>>>>> aed322c (Day 08: Terraform state backup and drift detection)
 *-state-backup*.json
 day-07-before-*.json
+
+# Generated Terraform output files
+**/generated/

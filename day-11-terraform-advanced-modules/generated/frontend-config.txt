@@ -1,0 +1,19 @@
+SERVICE CONFIGURATION
+
+Project: DevOps Learning Platform
+
+Environment: production
+
+Owner: Platform Engineering Team
+
+Service: frontend
+
+Description: Production React frontend
+
+Port: 3000
+
+Replicas: 3
+
+Tags: {"Critical":"true","Environment":"production","Owner":"Platform Engineering Team","Project":"Production","Team":"Platform"}
+
+Status: ACTIVE

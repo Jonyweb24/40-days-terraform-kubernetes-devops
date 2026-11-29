@@ -1,0 +1,15 @@
+MONITORING CONFIGURATION
+
+Project: DevOps Learning Platform
+
+Environment: production
+
+Monitoring Level: advanced
+
+Monitored Services:
+
+backend
+database
+frontend
+
+Monitoring Status: ENABLED
