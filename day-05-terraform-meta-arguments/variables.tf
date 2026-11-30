@@ -43,7 +43,7 @@ variable "service_ports" {
     backend  = 3000
     database = 3305
     redis    = 6379
-    nginx    =8080
+    nginx    = 8080
   }
 }
 
@@ -51,7 +51,7 @@ variable "enable_monitoring" {
   description = "Enable monitoring configuration"
   type        = bool
   default     = true
-  
+
 
 }
 
