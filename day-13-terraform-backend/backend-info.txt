@@ -1,0 +1,10 @@
+TERRAFORM BACKEND LAB
+
+Project: DevOps Day 13
+Backend: local
+State Location: state/terraform.tfstate
+
+Purpose:
+Learning Terraform Backend and State Management.
+
+Status:  ACTIVE

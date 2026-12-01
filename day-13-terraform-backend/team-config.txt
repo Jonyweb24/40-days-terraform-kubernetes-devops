@@ -1,0 +1,8 @@
+TEAM TERRAFORM CONFIGURATION
+
+Team: DevOps Team
+Backend: Local Backend
+State Management: Enabled
+
+Future Backend: AWS S3
+State Locking: Backend Dependent
