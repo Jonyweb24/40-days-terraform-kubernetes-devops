@@ -3,7 +3,7 @@ output "backend-type" {
 }
 
 output "state_file_location" {
-  value = "state/terraform.tfstate"
+  value = "state/terraform.day-13.tfstate"
 }
 
 output "generated_files" {

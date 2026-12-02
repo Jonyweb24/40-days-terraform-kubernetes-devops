@@ -38,3 +38,6 @@ day-07-before-*.json
 
 # Generated Terraform output files
 **/generated/
+
+day-14-floci-terraform/data/
+

@@ -44,4 +44,3 @@ http://localhost:4566
 
 ## Important
 Floci creates local emulated resources.
-It does not create real AWS resources.

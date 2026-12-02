@@ -1,0 +1,6 @@
+TERRFORM DB SAMPLE
+    
+ Project: DevOps Day 13
+ Storage: DB 
+content  = "Day 13 note: State file moved to state/terraform-day13.tfstate\n"
+

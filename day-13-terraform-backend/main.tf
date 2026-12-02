@@ -9,7 +9,7 @@ terraform {
   }
 
   backend "local" {
-    path = "state/terraform.tfstate"
+    path = "state/terraform-day-13.tfstate"
   }
 }
 provider "local" {}
@@ -44,5 +44,19 @@ resource "local_file" "team_config" {
 
       Future Backend: AWS S3
       State Locking: Backend Dependent
+  EOT 
+}
+
+# self test
+resource "local_file" "DB" {
+  filename = "${path.module}/terraform-db.txt"
+
+  content = <<-EOT
+   TERRFORM DB SAMPLE
+    
+    Project: DevOps Day 13
+    Storage: DB 
+   content  = "Day 13 note: State file moved to state/terraform-day13.tfstate\n"
+
   EOT 
 }
