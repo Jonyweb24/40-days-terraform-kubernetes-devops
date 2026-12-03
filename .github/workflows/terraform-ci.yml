@@ -37,7 +37,7 @@ jobs:
       TF_IN_AUTOMATION: "true"
       TF_INPUT: "false"
       TF_VAR_project_name: "terraform-ci-demo"
-      TF_VAR_environment: "dev"
+      TF_VAR_environment: "development"
       TF_VAR_owner: "devopsjony"
       TF_VAR_application_port: "8080"
       TF_VAR_enable_monitoring: "true"
