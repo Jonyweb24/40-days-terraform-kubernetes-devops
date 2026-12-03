@@ -5,7 +5,7 @@ variable "project_name" {
 }
 
 variable "environment" {
-  description = " Deployment environment"
+  description = " Development environment"
   type        = string
   default     = "development"
 

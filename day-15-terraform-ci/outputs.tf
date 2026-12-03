@@ -16,3 +16,6 @@ output "generated_files" {
     local_file.deployment_config.filename
   ]
 }
+output "redis_config_file" {
+  value = local_file.redis_config.filename
+}

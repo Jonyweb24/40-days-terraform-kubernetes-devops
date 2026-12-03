@@ -43,3 +43,18 @@ resource "local_file" "deployment_config" {
     Status: READY FOR REVIEW
   EOT
 }
+resource "local_file" "redis_config" {
+  filename = "${path.module}/redis-config.txt"
+
+  content = <<-EOT
+    REDIS CONFIGURATION
+
+    Project: ${var.project_name}
+    Environment: ${var.environment}
+
+    Port: 6379
+    Cache: Enabled
+
+    Managed By: Terraform
+  EOT
+}
