@@ -43,3 +43,14 @@ resource "local_file" "deployment_config" {
     Status: READY FOR REVIEW
   EOT
 }
+
+# Wrong to debug
+resource "local_file" "test_config" {
+  filename = "${path.module}/test.txt"
+  content  = "Testing CI"
+}
+
+resource "local_file" "wrong_config" {
+  filename = "wrong.txt"
+  content = "Testing"
+}
