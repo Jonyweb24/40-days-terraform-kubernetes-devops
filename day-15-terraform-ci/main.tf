@@ -3,7 +3,7 @@ terraform {
 
   required_providers {
     local = {
-      source = "hashicorp/local"
+      source  = "hashicorp/local"
       version = "~> 2.5"
     }
   }
@@ -11,26 +11,28 @@ terraform {
 provider "local" {}
 
 resource "local_file" "project_info" {
-  filename = "${path.module}/project-info.txt"
+  filename        = "${path.module}/project-info.txt"
+  file_permission = "0644"
 
-  content = <<-EOT 
-   TERRAFORM CI PROJECT 
-   
-   Project: ${var.project_name}
-   Environment: ${var.environment}
-   Owner: ${var.owner}
+  content = <<-EOT
+    TERRAFORM CI PROJECT
 
-   Managed By: Terraform 
-   CI Tool: Github Actions
+    Project: ${var.project_name}
+    Environment: ${var.environment}
+    Owner: ${var.owner}
 
-   Status: VALIDATED
-  EOT 
+    Managed By: Terraform
+    CI Tool: Github Actions
+
+    Status: VALIDATED
+  EOT
 }
 
 resource "local_file" "deployment_config" {
-  filename = "${path.module}/deployment-config.txt"
+  filename        = "${path.module}/deployment-config.txt"
+  file_permission = "0644"
 
-  content = <<-EOT 
+  content = <<-EOT
     DEPLOYMENT CONFIGURATION
 
     Project: ${var.project_name}
@@ -39,5 +41,5 @@ resource "local_file" "deployment_config" {
     Monitoring: ${var.enable_monitoring}
 
     Status: READY FOR REVIEW
-  EOT 
+  EOT
 }
