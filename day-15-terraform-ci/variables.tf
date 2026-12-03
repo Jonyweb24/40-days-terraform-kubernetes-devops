@@ -11,7 +11,7 @@ variable "environment" {
 
   validation {
     condition = contains(
-      ["development", "testing", "production"],
+      ["development", "testing", "staging", "production"],
       var.environment
     )
 
