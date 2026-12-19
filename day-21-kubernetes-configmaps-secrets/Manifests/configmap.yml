@@ -1,0 +1,33 @@
+apiVersion: v1
+kind: ConfigMap
+
+metadata:
+  name: app-config
+  namespace: development
+
+data:
+  APP_ENV: "development"
+  LOG_LEVEL: "debug"
+  FEATURE_FLAG: "true" 
+
+---
+apiVersion: v1
+kind: ConfigMap
+
+metadata:
+  name: nginx-content
+  namespace: development
+
+data:
+  app-info.html: |
+    <!DOCTYPE html>
+    <html>
+      <head>
+        <title>Kubernetes ConfigMap</title>
+      </head>
+      <body>
+        <h1>Hello from Kubernetes ConfigMap!</h1>
+        <p>Environment: Development</p>
+        <p>Managed by Kubernetes</p>
+      </body>
+    </html>
