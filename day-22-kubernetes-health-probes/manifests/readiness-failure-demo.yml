@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: nginx-readiness-failure
+  namespace: day22-probes
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: nginx-readiness-failure
+
+  template:
+    metadata:
+      labels:
+        app: nginx-readiness-failure
+
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:1.27
+
+          ports:
+            - containerPort: 80
+
+          readinessProbe:
+            httpGet:
+              path: /
+              port: 80
+            periodSeconds: 5
+            failureThreshold: 2
+
+          livenessProbe:
+            httpGet:
+              path: /
+              port: 80
+            periodSeconds: 10
+            failureThreshold: 3
