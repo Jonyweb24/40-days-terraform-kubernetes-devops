@@ -41,3 +41,11 @@ day-07-before-*.json
 
 day-14-floci-terraform/data/
 
+# day21
+*secret*.yml
+*secret*.yaml
+!*.example.yml
+!*.example.yaml
+.env
+*.pem
+*.key
