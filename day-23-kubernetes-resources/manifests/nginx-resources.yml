@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: nginx-resource-demo
+  namespace: day23-resources
+
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: nginx-resource-demo
+
+  template:
+    metadata:
+      labels:
+        app: nginx-resource-demo
+
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:1.27
+
+          ports:
+            - name: http
+              containerPort: 80
+
+          resources:
+            requests:
+              cpu: "250m"
+              memory: "128Mi"
+
+            limits:
+              cpu: "500m"
+              memory: "256Mi"
